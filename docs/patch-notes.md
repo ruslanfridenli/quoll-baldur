@@ -42,3 +42,4 @@
 - patch 36 — quoll baldur — sort spectrum
 - patch 37 — quoll baldur — sort spectrum
 - patch 38 — quoll baldur — sort spectrum
+- patch 39 — quoll baldur — sort spectrum

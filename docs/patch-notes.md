@@ -35,3 +35,4 @@
 - patch 29 — quoll baldur — sort spectrum
 - patch 30 — quoll baldur — sort spectrum
 - patch 31 — quoll baldur — sort spectrum
+- patch 32 — quoll baldur — sort spectrum

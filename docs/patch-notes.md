@@ -46,3 +46,4 @@
 - patch 40 — quoll baldur — sort spectrum
 - patch 41 — quoll baldur — sort spectrum
 - patch 42 — quoll baldur — sort spectrum
+- patch 43 — quoll baldur — sort spectrum

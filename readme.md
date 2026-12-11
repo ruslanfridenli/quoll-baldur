@@ -1,6 +1,6 @@
-# Quoll Baldur — Sort Spectrum
+# quoll baldur — sort spectrum
 
-A sorting algorithm visualizer featuring Merge: step-through animation, live comparison/swap counters, 6 algorithms and speed control.
+a sorting algorithm visualizer featuring merge: step-through animation, live comparison/swap counters, 6 algorithms and speed control.
 
 <div align="center">
 
@@ -8,13 +8,13 @@ A sorting algorithm visualizer featuring Merge: step-through animation, live com
 ![stack](https://img.shields.io/badge/stack-html%2Fcss%2Fjs%20%2B%20typescript-orange)
 ![pages](https://img.shields.io/badge/github%20pages-live-brightgreen)
 
-**[Live Demo](https://ruslanfridenli.github.io/quoll-baldur/)** · **[Deutsch ↓](#-deutsch)**
+**[live demo](https://ruslanfridenli.github.io/quoll-baldur/)** · **[deutsch ↓](#-deutsch)**
 
 </div>
 
 ---
 
-## Screenshots
+## screenshots
 
 ![desktop-main.png](docs/screenshots/desktop-main.png)
 
@@ -22,16 +22,16 @@ A sorting algorithm visualizer featuring Merge: step-through animation, live com
 
 ![mobile-main.png](docs/screenshots/mobile-main.png)
 
-## Features
+## features
 
 - 6 sorting algorithms visualized step by step
-- Live comparison and swap counters
-- Variable array size and animation speed
-- Canvas-rendered bar visualization
-- Keyboard-free one-click runs
-- English/German interface
+- live comparison and swap counters
+- variable array size and animation speed
+- canvas-rendered bar visualization
+- keyboard-free one-click runs
+- english/german interface
 
-## Local development
+## local development
 
 ```bash
 git clone https://github.com/ruslanfridenli/quoll-baldur.git
@@ -40,26 +40,26 @@ cd quoll-baldur
 npx serve .
 ```
 
-No build step, no dependencies — pure static site.
+no build step, no dependencies — pure static site.
 
 ---
 
-## 🇩🇪 Deutsch
+## 🇩🇪 deutsch
 
-### Quoll Baldur — Sort Spectrum
+### quoll baldur — sort spectrum
 
-Ein Visualisierer für Sortieralgorithmen mit Merge: Schritt-für-Schritt-Animation, Live-Zähler für Vergleiche/Vertauschungen, 6 Algorithmen und Temposteuerung.
+ein visualisierer für sortieralgorithmen mit merge: schritt-für-schritt-animation, live-zähler für vergleiche/vertauschungen, 6 algorithmen und temposteuerung.
 
-### Funktionen
+### funktionen
 
-- 6 Sortieralgorithmen Schritt für Schritt visualisiert
-- Live-Zähler für Vergleiche und Vertauschungen
-- Variable Arraygröße und Animationstempo
-- Canvas-Balkenvisualisierung
-- Ein-Klick-Ausführung
-- Englische/deutsche Oberfläche
+- 6 sortieralgorithmen schritt für schritt visualisiert
+- live-zähler für vergleiche und vertauschungen
+- variable arraygröße und animationstempo
+- canvas-balkenvisualisierung
+- ein-klick-ausführung
+- englische/deutsche oberfläche
 
-### Lokale Entwicklung
+### lokale entwicklung
 
 ```bash
 git clone https://github.com/ruslanfridenli/quoll-baldur.git
@@ -67,18 +67,14 @@ cd quoll-baldur
 npx serve .
 ```
 
-Reine statische Seite — kein Build-Schritt, keine Abhängigkeiten.
+reine statische seite — kein build-schritt, keine abhängigkeiten.
 
 ---
 
-## ☕ Support / Unterstützen
+## ☕ support / unterstützen
 
-Wenn dir diese Website beim Lernen hilft, würde mir eine Spende sehr viel bedeuten und dabei helfen, sie weiterzuentwickeln. Alternativ kannst du das Projekt mit einem Stern im github repo unterstützen. Vielen Dank!
-
-- Solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
-- Ethereum: `0x9c4fE1B2e9a1A9c22312c8296BB088Ca0e8F1B4e`
-- Bitcoin: `bc1p2jltk9ya9kyzv35d8kxn7mmg9jqkx66cqtgzqwe75zlr4v9jk4hsv468q7`
+- solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
 
 ---
 
-Made with care. Feedback welcome via issues.
+made with care. feedback welcome via issues.

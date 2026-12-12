@@ -233,3 +233,4 @@
 - patch 49 — quoll baldur — sort spectrum
 - patch 50 — quoll baldur — sort spectrum
 - patch 51 — quoll baldur — sort spectrum
+- patch 56 — quoll baldur — sort spectrum

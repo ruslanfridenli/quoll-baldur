@@ -84,3 +84,4 @@
 - patch 15 — quoll baldur — sort spectrum
 - patch 16 — quoll baldur — sort spectrum
 - patch 17 — quoll baldur — sort spectrum
+- patch 18 — quoll baldur — sort spectrum

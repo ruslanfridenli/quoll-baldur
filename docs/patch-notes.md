@@ -73,3 +73,4 @@
 - patch 4 — quoll baldur — sort spectrum
 - patch 5 — quoll baldur — sort spectrum
 - patch 6 — quoll baldur — sort spectrum
+- patch 7 — quoll baldur — sort spectrum

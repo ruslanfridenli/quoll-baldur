@@ -399,3 +399,4 @@
 - patch 68 — quoll baldur — sort spectrum
 - patch 69 — quoll baldur — sort spectrum
 - patch 70 — quoll baldur — sort spectrum
+- patch 71 — quoll baldur — sort spectrum

@@ -538,3 +538,4 @@
 - patch 224 — quoll baldur — sort spectrum
 - patch 225 — quoll baldur — sort spectrum
 - patch 226 — quoll baldur — sort spectrum
+- patch 228 — quoll baldur — sort spectrum

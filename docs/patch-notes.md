@@ -422,3 +422,4 @@
 - patch 91 — quoll baldur — sort spectrum
 - patch 92 — quoll baldur — sort spectrum
 - patch 95 — quoll baldur — sort spectrum
+- patch 96 — quoll baldur — sort spectrum

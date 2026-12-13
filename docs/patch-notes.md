@@ -500,3 +500,4 @@
 - patch 181 — quoll baldur — sort spectrum
 - patch 182 — quoll baldur — sort spectrum
 - patch 183 — quoll baldur — sort spectrum
+- patch 188 — quoll baldur — sort spectrum

@@ -489,3 +489,4 @@
 - patch 170 — quoll baldur — sort spectrum
 - patch 171 — quoll baldur — sort spectrum
 - patch 172 — quoll baldur — sort spectrum
+- patch 173 — quoll baldur — sort spectrum

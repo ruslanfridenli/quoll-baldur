@@ -463,3 +463,4 @@
 - patch 139 — quoll baldur — sort spectrum
 - patch 140 — quoll baldur — sort spectrum
 - patch 146 — quoll baldur — sort spectrum
+- patch 147 — quoll baldur — sort spectrum
